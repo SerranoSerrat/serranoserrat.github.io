@@ -97,7 +97,7 @@ This study examines how childhood emotions, traits, and behaviours influence con
 
 - **Immigrant Reactions to Outgroup Exposure** *(with Ignacio Jurado)* [<a href="https://osf.io/preprints/socarxiv/mwqhr_v1" style="color:#1184fe; text-decoration:none;">Working Paper</a>]
   
-  Revise and Resubmit, ***the Journal of Politics***
+  Conditionally Accepted, ***the Journal of Politics***
 
 - **Labor Market Demand and Attitudes toward Immigration** *(with Valentina Consiglio and Sergi Pardos-Prado)*
   
